@@ -15,8 +15,6 @@ A collection of hands-on labs exploring machine learning for resource-constraine
 | 8 | “On” and “off” keyword spotting for ESP32 | [Notebook](lab_8/2548525_Lab8_tinyml.ipynb) |
 | 9 | Webcam-to-ESP32 visual inference and scene observations | [Lab folder](lab_9/) |
 
-The Lab 3 notebook is titled “Lab 2” internally. The folder names follow the lab organization in this repository.
-
 ## Getting started
 
 Open a notebook in GitHub to inspect its code and saved output, or open it in Jupyter or Google Colab to run it. Follow the notebook cells for its specific dependencies, datasets and runtime instructions. Some exercises require sensor recordings, a microphone or ESP32 hardware.
